@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page Los Brothers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom, #0b0b0b, #0e1f17);
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+.header-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.countdown {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  padding-top: 1.3rem;
+}
+
+
+
+.countdown-box {
+  background-color: #25d366;
+  color: #fff;
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 60px;
+}
+
+.countdown-box div {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.countdown-box span {
+  font-size: 0.8rem;
+  display: block;
+  margin-top: 0.2rem;
+}
+
+.cta-header a {
+  background: #25d366;
+  color: #fff;
+  padding: 0.80rem 1.5rem; /* menos alto y ancho */
+  font-size: 1rem; /* texto más pequeño */
+  max-width: 250px; /* ancho máximo reducido */
+  font-weight: 700;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+  animation: pulse 2s infinite;
+}
+
+.cta-header a:hover {
+  background: #1dbf73;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.6);
+}
+
+/* Animación de pulso */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.8);
+  }
+  100% {
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+  }
+}
+
+
+/* Responsive: header en móviles */
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .countdown {
+    justify-content: center;
+  }
+
+  .cta-header a {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+    }
+    .hero {
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 2rem;
+      margin-top: 2rem;
+        line-height: 1.1;
+
+      font-family: 'Poppins',
+    }
+
+ 
+}
+
+
+
+
+    .hero video {
+   width: 100%;
+  max-width: 700px;
+  height: auto;
+  border: none;
+  margin: 0 auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.2);
+}
+    .section {
+      padding: 2rem 1.5rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: #aaffc3;
+    }
+    .benefits ul {
+      list-style: none;
+      padding: 0;
+    }
+    .benefits li {
+      background: #1e2e26;
+      color: #e6ffe9;
+      margin-bottom: 0.75rem;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .testimonials blockquote {
+      background: #1f1f1f;
+      border-left: 5px solid #25d366;
+      padding: 1rem;
+      margin: 1rem 0;
+      color: #d0ffd0;
+    }
+    .faq .faq-item {
+      margin-bottom: 1rem;
+    }
+    .faq .faq-item summary {
+      cursor: pointer;
+      font-weight: bold;
+      color: #aaffc3;
+    }
+    .faq .faq-item p {
+      color: #e6ffe9;
+    }
+    .cta {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    .cta a {
+      background: #25d366;
+      color: #fff;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      text-decoration: none;
+      border-radius: 8px;
+      display: inline-block;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    .video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.2);
+  display: block;
+}
+
+#playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #25d366;
+  color: white;
+  font-size: 2rem;
+  padding: 1rem 1.2rem; /* Ajuste para mantener proporción */
+  border: none;
+  border-radius: 8px; /* Bordes ligeramente redondeados, pero forma cuadrada */
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+  box-shadow: 0 0 15px rgba(37, 211, 102, 0.6);
+}
+
+/* Responsivo: celulares */
+@media (max-width: 480px) {
+  .countdown {
+    gap: 0.4rem;
+    justify-content: center;
+  }
+
+  .countdown-box { 
+    padding: 0.4rem 0.5rem;
+    min-width: 50px;
+    max-width: 60px;
+  }
+
+  .countdown-box div {
+    font-size: 1.2rem;
+  }
+
+  .countdown-box span {
+    font-size: 0.7rem;
+  }
+
+  .hero video {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+/* Pantallas grandes */
+@media (min-width: 1200px) {
+  header {
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .countdown {
+    justify-content: flex-start;
+    gap: 0.5mm;
+    margin-left: 1rem;
+    flex-wrap: nowrap;
+  }
+
+  .countdown-box {
+    min-width: 75px;
+    max-width: 80px;
+    font-size: 1.1rem;
+    padding: 0.5rem;
+    text-align: center;
+  }
+
+  .countdown-box div {
+    font-size: 2rem;
+  }
+
+  .countdown-box span {
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 0.2rem;
+  }
+
+  .hero video {
+    width: 70% !important;
+    max-width: 700px !important;
+  }
+}
+
+.hero {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}
+
+
+
+.countdown-container {
+  max-width: 400px;
+  width: 100%;
+}
+
+@media (min-width: 1200px) {
+  .countdown-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 1rem;
+  }
+
+  .countdown {
+    gap: 0.5mm;
+    flex-wrap: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .countdown-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .countdown {
+    gap: 0.4rem;
+  }
+
+  .countdown-box {
+    min-width: 55px;
+    padding: 0.4rem 0.5rem;
+  }
+
+  .countdown-box div {
+    font-size: 1.2rem;
+  }
+
+  .countdown-box span {
+    font-size: 0.75rem;
+  }
+}
+ /* seccion curso*/
+
+.course-promo {
+  padding: 4rem 1.5rem;
+  margin-top: 3rem;
+  background-color: #101c17;
+  color: #e6ffe9;
+}
+
+.promo-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: auto;
+  gap: 2rem;
+}
+
+.promo-image img {
+  width: 300px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(37, 211, 102, 0.3);
+}
+
+.promo-text h3 {
+  color: #aaffc3;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.promo-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.promo-text li {
+  background: #1e2e26;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .promo-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .promo-image img {
+    width: 80%;
+    margin-bottom: 1rem;
+  }
+
+  .promo-text ul {
+    padding: 0 1rem;
+  }
+
+  .promo-text a:hover {
+  background-color: #1dbf73;
+}
+}
+
+/* seccion ganchos */
+
+.no-es-section {
+  background-color: #161616;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.no-es-container {
+  max-width: 900px;
+  margin: auto;
+  color: #fff;
+}
+
+.no-es-container h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #ff5757;
+}
+
+.no-es-container h3 span {
+  color: #ffffff;
+  background: #ff5757;
+  padding: 0 0.5rem;
+  border-radius: 4px;
+}
+
+.no-es-container ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.no-es-container li {
+  background-color: #1e1e1e;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-left: 5px solid #ff5757;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.lead-magnet {
+  background: linear-gradient(135deg, #0e1f17, #1b3b2b);
+  padding: 3rem 1.5rem;
+  color: #e6ffe9;
+  text-align: center;
+}
+
+.lead-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.lead-text h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #aaffc3;
+}
+
+.lead-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #caffdc;
+}
+
+.lead-text a {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.lead-text a:hover {
+  background: #1dbf73;
+}
+
+@media (max-width: 768px) {
+  .no-es-container h3,
+  .lead-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .no-es-container li,
+  .lead-text p {
+    font-size: 1rem;
+  }
+
+  .lead-text a {
+    width: 100%;
+  }
+}
+
+/* seccion auditoria*/
+
+.audit-offer {
+	display: none;
+  background: linear-gradient(135deg, #0e1f17, #1c3e2e);
+  padding: 3rem 1.5rem;
+  color: #e6ffe9;
+  text-align: center;
+}
+
+.audit-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.audit-text h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #aaffc3;
+}
+
+.audit-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #caffdc;
+}
+
+.audit-text ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.audit-text li {
+  background: #1e2e26;
+  color: #e6ffe9;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-left: 5px solid #25d366;
+  border-radius: 8px;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.audit-text a {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s;
+  max-width: 100%;
+  text-align: center;
+  box-sizing: border-box;
+  white-space: normal;
+}
+
+.audit-text a:hover {
+  background: #1dbf73;
+}
+
+@media (max-width: 1024px) {
+  .audit-text a {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .audit-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .audit-text p,
+  .audit-text li {
+    font-size: 1rem;
+  }
+
+  .audit-text a {
+    width: 100%;
+  }
+}
+
+
+/* seccion testimonio */
+
+.testimonials-dynamic {
+  padding: 3rem 1.5rem;
+  background: #0e1f17;
+  color: #e6ffe9;
+  text-align: center;
+}
+
+.testimonials-dynamic h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #aaffc3;
+}
+
+.testimonial-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.testimonial-card {
+  background: #1e2e26;
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-width: 300px;
+  box-shadow: 0 0 15px rgba(37, 211, 102, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid #25d366;
+}
+
+.testimonial-card p {
+  font-style: italic;
+  color: #caffdc;
+  margin-bottom: 1rem;
+}
+
+.testimonial-card h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.testimonial-card span {
+  font-size: 0.9rem;
+  color: #9fe9c0;
+}
+
+@media (max-width: 768px) {
+  .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+/* Sección objetivo: ¿Este curso es para ti? */
+.target-audience {
+  background: #0e1f17;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  border-top: 2px solid #25d36630;
+  border-bottom: 2px solid #25d36630;
+}
+
+.target-audience h3 {
+  color: #aaffc3;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 5px #25d36655;
+}
+
+.target-audience ul {
+  list-style: none;
+  padding: 0;
+  max-width: 700px;
+  margin: auto;
+}
+
+.target-audience li {
+  position: relative;
+  background: linear-gradient(to right, #1e2e26, #182a21);
+  margin-bottom: 1rem;
+  padding: 1rem 1.2rem 1rem 3rem;
+  border-radius: 10px;
+  color: #e6ffe9;
+  font-size: 1.1rem;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 10px rgba(37, 211, 102, 0.1);
+}
+
+.target-audience li::before {
+  content: "✔️";
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #25d366;
+}
+
+.target-audience li:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(37, 211, 102, 0.25);
+}
+
+
+.purchase-notification {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: #ffffff;
+  color: #333333;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: translateY(20px);
+  font-weight: 500;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-left: 5px solid #25d366;
+}
+
+.purchase-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero {
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+  color: #f0f0f0;
+}
+
+/* Contenedor centrado y grande */
+.video-wrapper {
+  position: relative;
+  width: 85%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.2);
+  display: block;
+}
+
+/* Aplica a la sección del video */
+.hero {
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Contenedor del video con mismo ancho que el header */
+.hero .video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1200px; /* mismo ancho máximo que .header-content */
+  display: flex;
+  justify-content: center; /* centrado horizontal */
+}
+
+/* Video centrado y grande */
+.hero .video-wrapper video {
+  width: 85%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.2);
+}
+
+/* Botón de reproducir centrado */
+#playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #25d366;
+  color: white;
+  font-size: 2rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+  box-shadow: 0 0 15px rgba(37, 211, 102, 0.6);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .hero .video-wrapper video {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+
+#playButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #25d366;
+  color: white;
+  font-size: 2rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 10%;
+  cursor: pointer;
+  z-index: 10;
+  animation: pulse 1.5s infinite;
+  box-shadow: 0 0 15px rgba(37, 211, 102, 0.6);
+}
+
+/* Animación de pulso */
+@keyframes pulse {
+  0% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 0 15px rgba(37, 211, 102, 0.6); }
+  50% { transform: translate(-50%, -50%) scale(1.1); box-shadow: 0 0 25px rgba(37, 211, 102, 0.8); }
+  100% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 0 15px rgba(37, 211, 102, 0.6); }
+}
+
+/* Laptops pequeñas y pantallas grandes */
+@media (max-width: 1200px) {
+  .video-wrapper {
+    width: 90%;
+  }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  #playButton {
+    font-size: 1.5rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .video-wrapper {
+    width: 100%;
+  }
+}
+
+/* Solo para móviles */
+@media (max-width: 768px) {
+  /* Reorganizamos la sección del header */
+  .header-content {
+    display: flex;
+    flex-direction: column-reverse; /* invierte el orden */
+    align-items: center;
+  }
+
+  /* Aseguramos que el botón no ocupe todo el ancho si no quieres */
+  .cta-header a {
+    margin-top: 1rem;
+    width: auto;
+    text-align: center;
+  }
+}
+
+
+/* Botón flotante en móviles, ajustable a cualquier tamaño */
+.floating-mobile-btn {
+  position: absolute;
+  top: 75%; /* Altura relativa al video */
+  left: 50%;
+  margin-top: 10rem; /* separación estándar */
+  transform: translateX(-50%);
+  width: 90%; /* Ancho adaptable */
+  max-width: 400px; /* Evita que se vea enorme en celulares grandes */
+  min-width: 200px; /* Evita que se vea muy pequeño en celulares chicos */
+  text-align: center;
+  z-index: 15;
+}
+
+.floating-mobile-btn a {
+	margin-top: 1rem; /* separación estándar */
+  display: block;
+  padding: 1rem 1.2rem;
+  font-size: clamp(0.9rem, 4vw, 1.1rem); /* Tamaño de texto adaptable */
+  background: #25d366;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+}
+
+.floating-mobile-btn a:hover {
+  background: #1dbf73;
+}
+
+
+@media (max-width: 768px) {
+  /* El contenedor del video ocupa toda la pantalla */
+  .hero .video-wrapper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  /* Margen superior solo cuando el botón está debajo del video en móviles */
+@media (max-width: 768px) {
+  .mobile-below-video {
+    margin-top: 1.5rem; /* o el valor que prefieras */
+  }
+}
+
+
+  /* El video ocupa de borde a borde */
+  .hero .video-wrapper video {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0; /* Quitar esquinas redondeadas si quieres que llegue al borde exacto */
+  }
+}
+
+/* Ajuste general para celulares pequeños en ancho */
+@media (max-width: 400px) {
+  .floating-mobile-btn {
+    width: 85%;
+    max-width: 260px;
+    top: 77%; /* un poco más abajo */
+  }
+
+  .floating-mobile-btn a {
+    padding: 0.7rem 1rem;
+    font-size: 0.85rem; /* más pequeño */
+  }
+}
+
+/* Ajuste extra para celulares con pantalla muy baja en alto */
+@media (max-height: 600px) {
+  .floating-mobile-btn {
+    top: 80%; /* baja más para que no tape contenido */
+  }
+}
+
+/* Ajuste especial para pantallas extremadamente pequeñas (como 396x530 o menos) */
+@media (max-width: 396px) and (max-height: 530px) {
+  .floating-mobile-btn {
+    width: 80%;
+    max-width: 240px;
+    top: 82%; /* todavía más abajo */
+  }
+
+  .floating-mobile-btn a {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Si quieres que sea más para pantallas muy pequeñas */
+@media (max-width: 400px) {
+  .floating-mobile-btn {
+    margin-top: 1.5rem;
+  }
+}
+
+
+
+.benefits {
+  text-align: center;
+  margin: 2rem auto;
+  max-width: 600px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.benefits ul {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits li {
+  margin: 0.5rem 0;
+  font-weight: bold;
+  color: #25d366; /* verde similar al de tu tema */
+}
+
+.benefits li::before {
+  content: " ";
+  color: #25d366;
+}
+
+/* Ajuste general */
+.promo-list li {
+  display: flex;
+  align-items: center; /* icono y texto al centro */
+  gap: 0.6rem;
+  line-height: 1.4;
+}
+
+.promo-list li span {
+  flex-shrink: 0; /* el icono no se encoge */
+  font-size: 1.1rem; /* tamaño consistente */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+}
+
+/* Ajuste especial para pantallas pequeñas */
+@media (max-width: 768px) {
+  .promo-list li {
+    align-items: flex-start; /* icono arriba si hay salto de línea */
+  }
+  .promo-list li span {
+    margin-top: 0.15rem; /* ajuste fino de alineación */
+  }
+}
+
+/* Alineación perfecta de iconos en promo-text */
+.promo-text ul li {
+  display: grid;
+  grid-template-columns: 24px 1fr; /* Columna fija para icono */
+  align-items: start;
+  gap: 0.5rem;
+}
+
+.promo-text ul li::before {
+  content: "✅";
+  color: #25d366;
+  font-size: 1.1rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Eliminar check antiguo si lo tienes en el HTML */
+.promo-text ul li span {
+  display: none;
+}
+
+.promo-list li {
+  text-align: left; /* Asegura alineación a la izquierda */
+}
+
+.promo-text {
+  text-align: left;
+}
+
+
+/* CTA sobre el video a los 4:03 */
+.cta-overlay {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -22px;
+  background: #25d366;
+  color: #fff;
+  padding: 0.9rem 1.4rem;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 8px 25px rgba(37,211,102,0.25);
+  z-index: 20;
+  max-width: calc(100% - 24px);
+  display: none;            /* oculto por defecto */
+  opacity: 0;               /* para el fade-in */
+  transition: opacity .25s ease, transform .15s ease, background .2s ease;
+}
+
+.cta-overlay.show {
+  display: block;
+  opacity: 1;
+}
+
+.cta-overlay:hover {
+  background: #1dbf73;
+  transform: translateX(-50%) translateY(-1px);
+}
+
+/* Versión móvil más compacta */
+@media (max-width: 768px) {
+  .cta-overlay {
+    width: calc(100% - 40px); /* un poco menos ancho */
+    font-size: 0.9rem;        /* texto más pequeño */
+    padding: 0.7rem 1rem;     /* menos alto */
+    bottom: -12px;            /* ajusta la posición */
+    border-radius: 8px;       /* esquinas un poco menos redondeadas */
+  }
+}
+
+}
+
+/* Barra de progreso DEBAJO del video */
+.video-progress-bar {
+  position: relative;     /* ya no absoluta */
+  bottom: auto;
+  left: auto;
+  width: 85%;             /* mismo ancho visual que el video */
+  max-width: 900px;       /* mismo límite que el video */
+  margin: 10px auto 0;    /* separada y centrada */
+  height: 8px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.video-progress-bar .progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #25d366;    /* verde de tu marca */
+  transition: width 0.3s ease-out;
+}
+
+/* En móviles el video pasa a 100%, la barra también */
+@media (max-width: 768px) {
+  .video-progress-bar {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Video centrado y barra debajo, con el mismo ancho visual */
+.hero .video-wrapper {
+  position: relative;
+  width: 90%;
+  max-width: 1200px;       /* igual que tu header */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero .video-wrapper video {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.2);
+  display: block;
+}
+
+/* Barra de progreso debajo y centrada */
+.video-progress-bar {
+  position: relative;
+  width: 60%;
+  max-width: 900px;
+  margin: 10px auto 0;
+  height: 8px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 6px;
+  overflow: hidden;
+  z-index: 1; /* debajo del CTA/botón */
+}
+.video-progress-bar .progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #25d366;
+  transition: width 0.3s ease-out;
+}
+
+/* Botón play por encima del video */
+#playButton { z-index: 10; }
+
+/* CTA por encima de todo dentro del wrapper */
+.cta-overlay { z-index: 20; }
+
+@media (max-width: 768px) {
+  .hero .video-wrapper video,
+  .video-progress-bar {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+
+
+  </style>
+
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '24107883072194456');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=24107883072194456&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+
+
+</head>
+<body>
+<header>
+  <div class="header-content">
+    <div class="countdown">
+      <div class="countdown-box">
+        <div id="days">00</div>
+        <span>Días</span>
+      </div>
+      <div class="countdown-box">
+        <div id="hours">00</div>
+        <span>Horas</span>
+      </div>
+      <div class="countdown-box">
+        <div id="minutes">00</div>
+        <span>Minutos</span>
+      </div>
+      <div class="countdown-box">
+        <div id="seconds">00</div>
+        <span>Segundos</span>
+      </div>
+    </div>
+
+
+  </div>
+</header>
+
+
+
+
+
+<section class="hero">
+  <h2>Vende más fácil, más rápido, <br>con lo que ya tienes sin gastar de más.</h2>
+
+  <div class="video-wrapper">
+    <video id="video" playsinline preload="metadata">
+      <source src="pruebas.mp4" type="video/mp4" />
+      <source src="videos/prueba.ogg" type="video/ogg" />
+      Tu navegador no soporta la etiqueta de video HTML5.
+    </video>
+
+    <!-- Barra de progreso DEBAJO del video -->
+    <div class="video-progress-bar" id="vslProgress">
+      <div class="progress-fill" id="vslProgressFill"></div>
+    </div>
+
+    <!-- Botón Play sobre el video -->
+    <button id="playButton" type="button" aria-label="Reproducir video">Dale Play▶</button>
+
+    <!-- CTA que aparece a los 4:03 (ahora dentro del wrapper, se posiciona bien) -->
+    <a id="ctaOverlay" class="cta-overlay" href="https://pay.hotmart.com/R100783971X?off=6amn7rdf">
+      Acceder al Curso
+    </a>
+  </div>
+</section>
+
+
+<section class="benefits">
+  <ul>
+    <li>Es un único pago (sin mensualidades)</li>
+    <li>Acceso por 6 meses</li>
+  </ul>
+</section>
+
+<section class="course-promo">
+  <div class="promo-content">
+    <div class="promo-image">
+      <img src="ASISTENTE.png" alt="Curso Ventas por WhatsApp">
+    </div>
+
+
+    <div class="promo-text">
+      <h3>¿Qué incluye este curso?</h3>
+      <ul>
+        
+        <li>Tecnica de venta efectiva con mensajes listos para usar</li>
+        <li>Un asistente con inteligencia artificial para ayudarte a responder</li>
+        <li>Plantillas que puedes copiar y pegar en tu WhatsApp</li>
+        <li>Acceso inmediato + comunidad privada de apoyo</li>
+      </ul>
+      <a href="https://pay.hotmart.com/R100783971X?off=6amn7rdf" 
+       style="margin-top: 1rem; 
+       display: inline-block; 
+       background: #25d366; 
+       color: white; 
+       padding: 0.75rem 1.5rem; 
+       border-radius: 8px; 
+       text-decoration: none; 
+       font-weight: 600;">
+       Acceder al Curso
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section target-audience">
+  <h3>¿Este curso es para ti?</h3>
+  <ul>
+    <li>👉 Si tienes un negocio y no sabes cómo vender por WhatsApp</li>
+    <li>👉 Si ya estás vendiendo pero las personas te dejan en visto</li>
+    <li>👉 Si quieres aprender a vender sin presionar y sin hacer lives</li>
+    <li>👉 Si buscas un método paso a paso que puedas aplicar desde ya</li>
+  </ul>
+</section>
+
+
+<!-- SECCIÓN DE TESTIMONIOS -->
+<section class="testimonials-dynamic">
+  <h3>Testimonios Reales</h3>
+  <div class="testimonial-cards">
+
+    <div class="testimonial-card">
+      <img src="laura.jpeg" alt="Cliente 1">
+      <p>“Realmente este curso es muy económico para todo lo que entrega y aporta.
+            ya empecé a mejorar en mi negocio.”</p>
+      <h4>Adriana B</h4>
+      <span>Emprendedora</span>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="andres.jpeg" alt="Cliente 2">
+      <p>“Me dedico a la soldadura y carpintería y logré aumentar mis ventas, súper recomendado..”</p>
+      <h4>Cristobal Díaz </h4>
+      <span>Soldador profesional</span>
+    </div>
+
+
+  </div>
+</section>
+
+
+
+
+
+<!-- SECCIÓN: Auditoría gratuita por comprar hoy -->
+<section class="audit-offer">
+  <div class="audit-content">
+    <div class="audit-text">
+      <h3>🎁 Compra hoy y llévate una Auditoría totalmente GRATIS</h3>
+      <p>Al adquirir el curso hoy, recibirás una asesoría personalizada para revisar tu negocio o emprendimiento y ayudarte a mejorar tus ventas.</p>
+
+      <ul>
+        <li>✅ Diagnóstico completo de tu WhatsApp, redes y atención al cliente</li>
+        <li>✅ Recomendaciones claras para aumentar tus ventas con lo que ya tienes</li>
+        <li>✅ Análisis de oportunidades que no estás aprovechando</li>
+        <li>✅ Todo explicado con ejemplos fáciles de aplicar</li>
+      </ul>
+
+      <a href="https://pay.hotmart.com/R100783971X?off=6amn7rdf" >
+        Quiero mi Auditoría Gratis
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+  <section class="section faq">
+    <h3>Preguntas Frecuentes</h3>
+    <details class="faq-item">
+      <summary>¿Necesito ser Profecional en ventas?</summary>
+      <p>No, no necesitas ser profesional, este curso es para todo tipo de negocio.</p>
+    </details>
+    <details class="faq-item">
+      <summary>¿Tengo que invertir mucho dinero?</summary>
+      <p>No. Es un método con una inversión mínima y sin riesgos altos.</p>
+    </details>
+    <details class="faq-item">
+      <summary>¿Sirve si no tengo experiencia digital?</summary>
+      <p>Sí. Está diseñado para personas que están empezando desde cero.</p>
+    </details>
+  </section>
+
+  <section class="cta">
+    <a href="https://pay.hotmart.com/R100783971X?off=6amn7rdf&hotfeature=51&_hi=eyJjaWQiOiIxNzI2MTM3Njc2NDMxOTUwMTA1MTMzNTYxNjY3MjAiLCJiaWQiOiIxNzI2MTM3Njc2NDMxOTUwMTA1MTMzNTYxNjY3MjAiLCJzaWQiOiJhNmVjMmNhMDI4Y2I0MDhlOGRiNzZlYWZkMTZhNTdjOCJ9.1753859642225&bid=1753859643848" target="_blank">Quiero Acceder al Método</a>
+  </section>
+
+  <footer>
+    © 2025 Los Brothers. Todos los derechos reservados.
+  </footer>
+
+<div id="purchase-notification" class="purchase-notification">
+  <span id="purchase-text">
+    <strong style="color: #25d366;">✔</strong> Juan Pérez acaba de acceder el curso
+  </span>
+</div>
+
+
+
+<script>
+  // Establece la fecha límite: 15 minutos desde ahora
+  const countdownDate = new Date().getTime() + 15 * 60 * 1000;
+
+  const daysEl = document.getElementById('days');
+  const hoursEl = document.getElementById('hours');
+  const minutesEl = document.getElementById('minutes');
+  const secondsEl = document.getElementById('seconds');
+
+  function updateCountdown() {
+    const now = new Date().getTime();
+    const distance = countdownDate - now;
+
+    // Si el tiempo llegó a cero
+    if (distance <= 0) {
+      clearInterval(interval);
+      daysEl.textContent = "00";
+      hoursEl.textContent = "00";
+      minutesEl.textContent = "00";
+      secondsEl.textContent = "00";
+      return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    daysEl.textContent = days.toString().padStart(2, '0');
+    hoursEl.textContent = hours.toString().padStart(2, '0');
+    minutesEl.textContent = minutes.toString().padStart(2, '0');
+    secondsEl.textContent = seconds.toString().padStart(2, '0');
+  }
+
+  // Ejecutar la función cada segundo
+  const interval = setInterval(updateCountdown, 1000);
+  updateCountdown(); // Mostrar inmediatamente al cargar
+</script>
+
+
+<script>
+  document.getElementById("playButton").addEventListener("click", function () {
+    const video = document.getElementById("video");
+    video.volume = 1;
+    video.play();
+    this.style.display = "none";
+  });
+</script>
+
+
+<script>
+  const names = [
+      "Juan", "María", "Carlos", "Ana", "Pedro", "Lucía", "Andrés", "Camila",
+  "José", "Valentina", "Daniel", "Gabriela", "Santiago", "Paula", "Felipe", "Laura",
+  "Mateo", "Isabella", "Luis", "Sofía", "Manuel", "Diana", "Martín", "Carolina",
+  "Esteban", "Mónica", "Javier", "Natalia", "Ricardo", "Juliana", "Hugo", "Patricia",
+  "Sebastián", "Claudia", "Fernando", "Elena", "Raúl", "Adriana", "Víctor", "Lorena",
+  "Gonzalo", "Teresa", "Álvaro", "Patricia", "Ignacio", "Marisol", "Óscar", "Cecilia",
+  "Héctor", "Beatriz", "Rubén", "Daniela", "Francisco", "Ángela", "Guillermo", "Antonia",
+  "Emilio", "Pilar", "Eduardo", "Liliana", "Cristian", "Rosa", "Alexis", "Andrea",
+  "Pablo", "Jimena", "Marcos", "Yesenia", "Iván", "Verónica", "Tomás", "Luz",
+  "Camilo", "Catalina", "Diego", "Tatiana", "Samuel", "Mariana", "Alex", "Gloria",
+  "Julio", "Elsa", "Nicolás", "Clara", "Ángel", "Fabiola", "Rodrigo", "Marta",
+  "Ramiro", "Emilia", "Adrián", "Rebeca", "Mauricio", "Leticia", "Félix", "Susana",
+  "Leandro", "Rocío", "Cristóbal", "Noelia", "Arturo", "Silvia", "Leonardo", "Alicia",
+  "Ismael", "Brenda", "Aarón", "Norma", "Ezequiel", "Estela", "Salvador", "Consuelo",
+  "Elías", "Magdalena", "Valentín", "Bárbara", "Maximiliano", "Inés", "Hernán", "Julia"
+  ];
+
+  const purchaseText = document.getElementById("purchase-text");
+  const notification = document.getElementById("purchase-notification");
+
+  function showFakePurchase() {
+    const randomName = names[Math.floor(Math.random() * names.length)];
+    purchaseText.innerHTML = `<strong style="color: #25d366;">✔</strong> ${randomName} acaba de acceder  curso`;
+
+    notification.classList.add("show");
+
+    // Ocultar después de 5 segundos
+    setTimeout(() => {
+      notification.classList.remove("show");
+    }, 5000);
+  }
+
+  // Mostrar notificación cada 15 segundos
+  setInterval(showFakePurchase, 20000);
+
+  document.getElementById("playButton").addEventListener("click", function () {
+  const video = document.getElementById("video");
+  video.volume = 1;
+  video.play();
+  this.style.display = "none";
+});
+</script>
+
+<script>
+// Mueve el botón debajo del video solo en móviles
+function moveButtonMobil {
+  const button = document.querySelector(".cta-header");
+  const videoSection = document.querySelector(".hero .video-wrapper");
+
+  if (window.innerWidth <= 768) {
+    // Solo mover si no está ya en la posición
+    if (!document.querySelector(".hero .cta-header")) {
+      videoSection.insertAdjacentElement("afterend", button);
+      button.classList.add("mobile-below-video");
+    }
+  } else {
+    // Volver a ponerlo en el header
+    const headerContent = document.querySelector(".header-content");
+    if (!headerContent.querySelector(".cta-header")) {
+      headerContent.appendChild(button);
+      button.classList.remove("mobile-below-video");
+    }
+  }
+}
+
+window.addEventListener("load", moveButtonMobile);
+window.addEventListener("resize", moveButtonMobile);
+</script>
+
+<script>
+(function() {
+  const video = document.getElementById('video');
+  const cta   = document.getElementById('ctaOverlay');
+  if (!video || !cta) return;
+
+  const TARGET_TIME = 243; // 4 min 03 s
+  let overlayShown = false;
+
+  function showOverlay() {
+    if (!overlayShown) {
+      overlayShown = true;
+      cta.classList.add('show');
+      // si no quieres volver a ocultarlo en loop, comenta la línea siguiente
+      video.removeEventListener('timeupdate', checkTime);
+    }
+  }
+
+  function checkTime() {
+    // pequeño margen para no fallar por redondeos
+    if (video.currentTime >= (TARGET_TIME - 0.2)) {
+      showOverlay();
+    }
+  }
+
+  // Mostrar cuando el tiempo llegue a 4:03 (o si el usuario adelanta)
+  video.addEventListener('timeupdate', checkTime);
+  video.addEventListener('seeked', checkTime);
+
+  // Si usas loop y quieres que se esconda al reiniciar:
+  video.addEventListener('ended', function() {
+    if (video.loop) {
+      overlayShown = false;
+      cta.classList.remove('show');
+      // rearmar el listener para el siguiente ciclo
+      video.addEventListener('timeupdate', checkTime, { once: false });
+    }
+  });
+})();
+</script>
+
+
+<script>
+// --- FIX: había un typo que rompe JS en móviles
+// function moveButtonMobil { ... }  -> cámbialo por:
+function moveButtonMobile() {
+  const button = document.querySelector(".cta-header");
+  const videoSection = document.querySelector(".hero .video-wrapper");
+  if (!button || !videoSection) return;
+
+  if (window.innerWidth <= 768) {
+    if (!document.querySelector(".hero .cta-header")) {
+      videoSection.insertAdjacentElement("afterend", button);
+      button.classList.add("mobile-below-video");
+    }
+  } else {
+    const headerContent = document.querySelector(".header-content");
+    if (headerContent && !headerContent.querySelector(".cta-header")) {
+      headerContent.appendChild(button);
+      button.classList.remove("mobile-below-video");
+    }
+  }
+}
+window.addEventListener("load", moveButtonMobile);
+window.addEventListener("resize", moveButtonMobile);
+</script>
+
+
+<script>
+(function () {
+  const video = document.getElementById('video');
+  const playBtn = document.getElementById('playButton');
+  const cta = document.getElementById('ctaOverlay');
+  const fill = document.getElementById('vslProgressFill');
+  if (!video || !playBtn || !cta || !fill) return;
+
+  // 1) Play overlay
+  playBtn.addEventListener('click', () => {
+    video.volume = 1;
+    video.play();
+    playBtn.style.display = 'none';
+  });
+
+  // 2) Barra de progreso con “sensación rápida” (ease-out) pero sincronizada
+  function easeOutQuad(x) { return 1 - (1 - x) * (1 - x); }
+  function updateProgress() {
+    if (!video.duration || !isFinite(video.duration)) return;
+    const ratio = Math.min(Math.max(video.currentTime / video.duration, 0), 1);
+    const eased = easeOutQuad(ratio);
+    fill.style.width = (eased * 100).toFixed(2) + '%';
+  }
+  video.addEventListener('loadedmetadata', updateProgress);
+  video.addEventListener('timeupdate', updateProgress);
+  video.addEventListener('seeking', updateProgress);
+  video.addEventListener('play', updateProgress);
+  video.addEventListener('ended', () => {
+    // Si vas a usar loop, resetea la barra cuando reinicie
+    if (video.loop) {
+      fill.style.width = '0%';
+      requestAnimationFrame(updateProgress);
+    } else {
+      fill.style.width = '100%';
+    }
+  });
+
+  // 3) Mostrar CTA a los 4:03 (243s)
+  const TARGET_TIME = 243; // 4 min 03 s
+  let overlayShown = false;
+  function checkTime() {
+    if (!overlayShown && video.currentTime >= (TARGET_TIME - 0.15)) {
+      overlayShown = true;
+      cta.classList.add('show'); // usa tu clase .show existente
+      video.removeEventListener('timeupdate', checkTime);
+    }
+  }
+  video.addEventListener('timeupdate', checkTime);
+  video.addEventListener('seeked', checkTime);
+
+  // Primer pintado
+  updateProgress();
+})();
+</script>
+
+<script>
+document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    fbq('track', 'Lead'); // o 'Purchase' si es compra directa
+  });
+});
+</script>
+
+
+
+</body>
+</html>
